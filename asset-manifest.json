@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/SHOPME/static/css/main.165e3edc.css",
+    "main.js": "/SHOPME/static/js/main.17b935a7.js",
+    "static/js/453.311b3dbc.chunk.js": "/SHOPME/static/js/453.311b3dbc.chunk.js",
+    "index.html": "/SHOPME/index.html",
+    "main.165e3edc.css.map": "/SHOPME/static/css/main.165e3edc.css.map",
+    "main.17b935a7.js.map": "/SHOPME/static/js/main.17b935a7.js.map",
+    "453.311b3dbc.chunk.js.map": "/SHOPME/static/js/453.311b3dbc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.165e3edc.css",
+    "static/js/main.17b935a7.js"
+  ]
+}
